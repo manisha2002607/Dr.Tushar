@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grandmaster Dr.Tushar Malewar | Healer & Lifestyle Coach</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+
+body{background:#f4f6fb;color:#333;scroll-behavior:smooth}
+
+/* HEADER */
+header{
+background:linear-gradient(120deg,#ff7e00,#ffb347);
+color:white;
+padding:90px 20px;
+text-align:center;
+animation:fadeIn 2s
+}
+
+header h1{font-size:44px}
+header p{margin-top:10px;font-size:18px}
+
+/* NAV */
+nav{
+position:sticky;
+top:0;
+background:#111;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+z-index:1000
+}
+
+nav a{
+color:white;
+padding:15px 22px;
+text-decoration:none;
+transition:.3s
+}
+
+nav a:hover{background:#ff7e00}
+
+section{padding:80px 20px;text-align:center}
+
+/* PROFILE */
+.profile img{
+width:230px;
+border-radius:50%;
+border:6px solid #ff7e00;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+transition:.4s
+}
+
+.profile img:hover{transform:scale(1.08)}
+
+/* CARDS */
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:35px
+}
+
+.card{
+background:white;
+width:260px;
+padding:25px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,.1);
+transition:.4s
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 12px 25px rgba(0,0,0,.25)
+}
+
+/* GALLERY */
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:30px
+}
+
+.gallery img{
+width:260px;
+border-radius:10px;
+transition:.4s
+}
+
+.gallery img:hover{transform:scale(1.07)}
+
+/* VIDEOS */
+.video-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:30px
+}
+
+.video-grid iframe{
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+transition:.4s
+}
+
+.video-grid iframe:hover{transform:scale(1.05)}
+
+/* CONTACT */
+.contact{
+background:#111;
+color:white
+}
+
+.contact form{
+max-width:500px;
+margin:auto;
+margin-top:25px
+}
+
+.contact input,.contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px
+}
+
+.contact button{
+padding:12px 25px;
+background:#ff7e00;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer
+}
+
+/* SOCIAL */
+.social{margin-top:25px}
+
+.social a{
+margin:0 10px;
+color:#ffb347;
+text-decoration:none;
+font-size:18px
+}
+
+/* FLOAT BUTTONS */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-size:18px;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,.3)
+}
+
+.call{
+position:fixed;
+bottom:80px;
+right:20px;
+background:#ff7e00;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-size:18px;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,.3)
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px
+}
+
+/* SCROLL ANIMATION */
+.fade{opacity:0;transform:translateY(40px);transition:1s}
+.fade.show{opacity:1;transform:translateY(0)}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Grandmaster Dr.Tushar Malewar</h1>
+<p>Healer • Lifestyle Coach • Ayurveda Expert</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#therapies">Therapies</a>
+<a href="#gallery">Gallery</a>
+<a href="#videos">Videos</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="profile fade" id="about">
+<img src="profile.jpg.png" alt="Tushar Malewar">
+<h2 style="margin-top:20px">About Dr. Tushar Malewar</h2>
+<p style="max-width:850px;margin:20px auto">
+Tushar Malewar is the director of Shri Datta Ayurveda Institute and Research Center. He is a healer and lifestyle coach who has studied Ayurveda, naturopathy, electrohomeopathy and multiple energy healing therapies. Guruji helps people achieve physical, mental, emotional and spiritual balance through meditation, mind power and holistic healing.
+</p>
+</section>
+
+<section id="therapies" class="fade">
+<h2>Therapies & Training</h2>
+<div class="cards">
+<div class="card">Reiki Healing</div>
+<div class="card">Hypnotherapy</div>
+<div class="card">Third Eye Activation</div>
+<div class="card">Pendulum Dowsing</div>
+<div class="card">Angel Therapy</div>
+<div class="card">Silva Mind Control</div>
+<div class="card">Subconscious Mind Training</div>
+<div class="card">Meditation Training</div>
+</div>
+</section>
+
+<section id="gallery" class="fade">
+<h2>Photo Gallery</h2>
+<div class="gallery">
+<img src="photo1.jpg.png">
+<img src="photo2.jpg.png">
+<img src="photo3.jpg.png">
+<img src="photo4.jpg.png">
+</div>
+</section>
+
+<section id="videos" class="fade">
+<h2> YouTube Videos</h2>
+<div class="video-grid">
+
+<iframe width="350" height="220" src="https://www.youtube.com/embed/KvEjW2Ku_80" allowfullscreen></iframe>
+
+<iframe width="350" height="220" src="https://www.youtube.com/embed/8vPBGsLcRxY" allowfullscreen></iframe>
+
+<iframe width="350" height="220" src="https://www.youtube.com/embed/36O9JLV9wLk" allowfullscreen></iframe>
+
+</div>
+</section>
+
+<section id="contact" class="contact fade">
+<h2>Contact Us</h2>
+<p style="margin-top:10px">Phone: +917030980700</p>
+<p>Email: tusharmalewar72@gmail.com.com</p>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<div class="social">
+<a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fyoutube.com%2F%40tusharmalewar4641&h=AT7Z1wm_ezWIH1mrAXvf-xJPyfHP9nANpB8uFXCDBy37_-RHH0ZQDhY9Qnk8XxKTaOc83a4m5zenxNe5Hw9Dtc2rU7_o5QF0Vn3T3F8-JmobTm0WnBntxfT6yU3n3nw0LbOLVuLe06NshMBZkzyUJ-bgoVGic6mEs8zY" target="_blank">YouTube</a>
+<a href="https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbHlWaGt6TGYxYW5uV2d6RUE3ZUgteWdRckt3d3xBQ3Jtc0tuQkdvaGdaYWJKbVNQZFBPZjlVMHh6QkJfWXpGNEY3dTJ3LWlfaHViTjFQZzlDZ01QNldkMDdKU3NELUR2OGhKMGpxNGI1X0pGU0N4eHpRVVVXb3o0WG8xQ1N1VTNUU1ltLUQ0cWJERmdlOVRlaXRiOA&q=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100076601705779" target="_blank">Facebook</a>
+<a href="https://www.instagram.com/drtusharmalewar/" target="_blank">Instagram</a>
+<a href="https://in.linkedin.com/in/tushar-malewar-49a262229" target="_blank">LinkedIn</a>
+<a href="https://drtusharmalewareducation.com/about-us/" target="_blank">Google</a>
+</div>
+
+</section>
+
+<footer>
+© 2026 Tushar Malewar | All Rights Reserved
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917030980700" target="_blank">WhatsApp</a>
+<a class="call" href="tel:+917030980700">Call</a>
+
+<script>
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){entry.target.classList.add('show')}
+})
+})
+
+document.querySelectorAll('.fade').forEach(el=>observer.observe(el))
+
+</script>
+
+</body>
+</html>
